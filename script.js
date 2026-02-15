@@ -209,5 +209,29 @@ function printReceipt() {
     window.print();
 }
 
+document.getElementById("searchForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    
+    const query = document.getElementById("searchInput").value.toLowerCase().trim();
+    
+    if (!query) {
+        renderProducts();
+    } else {
+        const filtered = products.filter(p => 
+            p.name.toLowerCase().includes(query) ||
+            p.desc.toLowerCase().includes(query) ||
+            p.category.toLowerCase().includes(query)
+        );
+        renderProducts(filtered);
+    }
+    
+    setTimeout(() => {
+        document.getElementById("productList").scrollIntoView({ 
+            behavior: "smooth",
+            block: "start"
+        });
+    }, 100);
+});
+
 renderProducts();
 renderCart();
