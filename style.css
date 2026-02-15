@@ -1,0 +1,187 @@
+body {
+    background: #f8fafc;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.navbar {
+    padding: 18px 0;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.07) !important;
+}
+
+.navbar-brand span {
+    font-size: 1.55rem;
+    letter-spacing: -0.5px;
+}
+
+.hero {
+    padding: 160px 0 110px;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), 
+                url('https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?q=80&w=2070') center/cover no-repeat;
+}
+
+.hero h1 {
+    text-shadow: 0 3px 10px rgba(0,0,0,0.4);
+}
+
+.hero .lead {
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+    transition: all 0.35s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(37, 99, 235, 0.15);
+}
+
+.product-img {
+    height: 190px;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .product-img {
+    transform: scale(1.08);
+}
+
+.input-group .form-control {
+    border-radius: 50px 0 0 50px;
+    padding: 14px 20px;
+    border: 2px solid #e2e8f0;
+}
+
+.input-group .btn {
+    border-radius: 0 50px 50px 0;
+    padding: 0 24px;
+}
+
+#cartSection {
+    background: white;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 100px;
+}
+
+.btn-primary {
+    border-radius: 14px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.25);
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(13, 110, 253, 0.35);
+}
+
+footer {
+    background: #0f172a;
+    color: #cbd5e1;
+    padding: 60px 0 30px;
+}
+
+footer h5 {
+    color: white;
+}
+
+#cartCount {
+    font-size: 0.75rem;
+    padding: 2px 6px;
+}
+
+@media print {
+
+    @page {
+        size: auto;
+        margin: 12mm 10mm;
+    }
+
+    html, body {
+        height: auto !important;
+        overflow: visible !important;
+        background: white !important;
+    }
+
+    body * {
+        display: none !important;
+    }
+
+    #receiptModal,
+    #receiptModal .modal-dialog,
+    #receiptModal .modal-content,
+    #receiptModal .modal-body,
+    #receiptModal .modal-body * {
+        display: block !important;
+    }
+
+    #receiptModal .modal-header,
+    #receiptModal .modal-footer {
+        display: none !important;
+    }
+
+    #receiptModal {
+        position: static !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .modal-dialog {
+        max-width: 620px !important;
+        margin: 0 auto !important;
+    }
+
+    .modal-content {
+        border: none !important;
+        box-shadow: none !important;
+        background: white !important;
+    }
+
+    #receiptContent {
+        padding: 25px 30px;
+        font-family: 'Arial', 'Helvetica', sans-serif;
+        font-size: 15px;
+        color: #222;
+        line-height: 1.6;
+    }
+
+    #receiptContent h4 {
+        margin: 0 0 15px 0;
+        font-size: 22px;
+        text-align: center;
+    }
+
+    #receiptContent .store-info {
+        text-align: center;
+        margin-bottom: 25px;
+        font-size: 14px;
+    }
+
+    #receiptContent hr {
+        border: 0;
+        border-top: 2px dashed #999;
+        margin: 18px 0;
+    }
+
+    #receiptContent p {
+        margin: 6px 0;
+    }
+
+    #receiptContent .totals {
+        margin-top: 20px;
+    }
+
+    #receiptContent .grand-total {
+        font-size: 18px;
+        font-weight: bold;
+        color: #0d6efd;
+    }
+}
